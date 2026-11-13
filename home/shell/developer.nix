@@ -1,6 +1,8 @@
 { pkgs, ... }:
 {
   home.packages = with pkgs; [
+    duckdb
+
     # 🤓 C
     gcc
     pkg-config

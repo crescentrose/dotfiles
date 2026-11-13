@@ -31,10 +31,13 @@
 
   # Enable network auto-discovery
   services.avahi = {
-    publish.enable = true;
-    publish.userServices = true;
     enable = true;
     nssmdns4 = true;
     openFirewall = true;
+
+    settings.publish = {
+      disable-publishing = false;
+      disable-user-service-publishing = false;
+    };
   };
 }

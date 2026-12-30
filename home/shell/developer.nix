@@ -49,5 +49,8 @@
 
     # Task runner
     just
+
+    # Docs
+    typst
   ];
 }
